@@ -69,10 +69,6 @@ wp-content/themes/twentyfifteen/inc/template-tags.php
 wp-content/themes/twentyfifteen/inc/customizer.php
 wp-content/themes/twentyfifteen/inc/custom-header.php
 wp-content/themes/twentyfifteen/inc/back-compat.php
-wp-content/languages/themes/twentyfourteen-fr_FR.mo
-wp-content/languages/themes/twentysixteen-fr_FR.mo
-wp-content/languages/themes/twentysixteen-fr_FR.po
-wp-content/languages/themes/twentyfourteen-fr_FR.po
 wp-content/themes/twentysixteen/functions.php
 wp-content/themes/twentysixteen/css/ie.css
 wp-content/themes/twentysixteen/css/editor-style.css
