@@ -156,7 +156,6 @@ ext:cgi intitle:"control panel" "enter your owner password to continue!"
 intitle:"ListMail Login" admin -demo
 intitle:"Test Page for the Apache HTTP Server on Fedora Core" intext:"Fedora Core Test Page"
 intitle:asterisk.management.portal web-access
-intitle:"Flash Operator Panel" -ext:php -wiki -cms -inurl:asternic -inurl:sip -intitle:ANNOUNCE -inurl:lists
 intitle:index.of /maildir/new/
 intitle:"OfficeConnect Wireless 11g Access Point" "Checking your browser"
 powered.by.instaBoard.version.1.3
@@ -234,7 +233,6 @@ intitle:"web-cyradm"|"by Luc de Louw" "This is only for authorized users" -tar.g
 inurl:chitchat.php "choose graphic"
 "Please authenticate yourself to get access to the management interface"
 ext:inc "pwd=" "UID="
-intext:"Master Account" "Domain Name" "Password" inurl:/cgi-bin/qmailadmin
 intitle:guestbook inurl:guestbook "powered by Advanced guestbook 2.*" "Sign the Guestbook"
 "powered by Gallery v" "[slideshow]"|"images" inurl:gallery
 intitle:"Backup-Management (phpMyBackup v.0.4 beta * )" -johnny.ihackstuff
@@ -360,7 +358,6 @@ intext:"powered by gcards" -ihackstuff -exploit
 "powered by claroline" -demo
 "PhpCollab . Log In" | "NetOffice . Log In" | (intitle:"index.of." intitle:phpcollab|netoffice inurl:phpcollab|netoffice -gentoo)
 intext:"2000-2001 The phpHeaven Team" -sourceforge
-intext:"2000-2001 The phpHeaven Team" -sourceforge
 "2004-2005 ReloadCMS Team."
 "powered by phplist" | inurl:"lists/?p=subscribe" | inurl:"lists/index.php?p=subscribe" -ubbi -bugs +phplist -tincan.co.uk
 intitle:"IVC Control Panel"
@@ -402,7 +399,6 @@ allintitle: EDR400 login | Welcome
 intitle:"Divar Web Client"
 intitle:"Live View / - AXIS" | inurl:view/view.shtml OR inurl:view/indexFrame.shtml | intitle:"MJPG Live Demo" | "intext:Select preset position"
 allintitle: Axis 2.10 OR 2.12 OR 2.30 OR 2.31 OR 2.32 OR 2.33 OR 2.34 OR 2.40 OR 2.42 OR 2.43 "Network Camera "
-intitle:"Login to @Mail" (ext:pl | inurl:"index") -dwaffleman
 ext:php intext:"$dbms""$dbhost""$dbuser""$dbpasswd""$table_prefix""phpbb_installed"
 "Powered by sendcard - an advanced PHP e-card program" -site:sendcard.org
 "powered by xmb"
@@ -564,7 +560,6 @@ powered by x7 chat 1.3.6b
 intext:Powered by Infront
 Powered by Info Fisier.
 Powered by WHMCompleteSolution - or inurl:WHMCS
-inurl:"product_desc.php?id=" Powered by Zeeways.com
 "Website powered by Subdreamer CMS & Sequel Theme Designed by indiqo.media"
 "Desenvolvido por WeBProdZ"
 inurl:"inurl:file.php?recordID="
@@ -588,17 +583,13 @@ allintext:"Latest Pictures" Name Gender Profile Rating
 inurl:"noticias.php?notiId="
 Copyright 2008 Free Image & File Hosting
 "PHP Gallery © 2010 PHP Weby hostgator coupon"
-"Send amazing greetings to your friends and relative!"
-"PHP Gallery © 2010 PHP Weby hostgator coupon"
 Copyright Â© 2007 Agares Media. Powered by AMCMS3.
 inurl:"lista_articulos.php?id_categoria="
 "PHPWebAdmin for hMailServer" intitle:PHPWebAdmin -site:hmailserver.com
 Copyright 2010 My Hosting. All rights reserved
-"PHP Gallery © 2010 PHP Weby hostgator coupon"
 "index.php?option=com_chronocontact" / "com_chronocontact"
 "pages.php?page_ID=" "K9 Kreativity"
 intitle:index.of intext:"secring.skr"|"secring.pgp"|"secring.bak"
-inurl:"picture.php?cat=" "Powered by PhpWebGallery 1.3.4"
 "index.php?option=com_chronoconnectivity" / "com_chronoconnectivity
 Powered by cP Creator v2.7.1
 intitle:index.of passwd passwd.bak
@@ -729,14 +720,11 @@ intitle:"Index of" spwd.db passwd -pam.conf
 "Powered by cpCommerce"
 "propulsÃ© par JBlog"
 "Help * Contact * Imprint * Sitemap" | "powered by papoo" | "powered by cms papoo"
-"Help * Contact * Imprint * Sitemap" | "powered by papoo" | "powered by cms papoo"
-"100% | 50% | 25%" "Back to gallery" inurl:"show.php?imageid="
 "Powered by PHP-Update" -site:www.php-update.co.uk
 "powered by jaws" | "powered by the jaws project" | inurl:?gadget=search
 intitle:"Index of..etc" passwd
 "FlatNuke" "Valid HTML 4.01!" "Valid CSS!" "Get RSS 2.0 Feed" "Get RSS
 "Powered by BLOG:CMS"|"Powered by blogcms.com"|"2003-2004, Radek Hulán"
-"FlatNuke" "Valid HTML 4.01!" "Valid CSS!" "Get RSS 2.0 Feed" "Get RSS
 "Powered by PHP Photo Album"
 "Site powered by GuppY" | "Site créé avec GuppY" +inurl:lng=
 "This site is powered by e107"|inurl:e107_plugins|e107_handlers|e107_files
@@ -796,7 +784,6 @@ filetype:ini "Bootstrap.php" (pass|passwd|password|pwd)
 inurl:view.php?board1_sn=
 inurl:"amfphp/browser/servicebrowser.swf"
 inurl:"/Application Data/Filezilla/*" OR inurl:"/AppData/Filezilla/*" filetype:xml
-filetype:reg reg HKEY_CURRENT_USER SSHHOSTKEYS
 inurl:php intitle:"Cpanel , FTP CraCkeR"
 filetype:php inurl:tiki-index.php +sirius +1.9.*
 filetype:sql inurl:wp-content/backup-*
@@ -1228,7 +1215,6 @@ intitle:"500 Internal Server Error" "server at"
 "You have an error in your SQL syntax near"
 "Supplied argument is not a valid MySQL result resource"
 "ORA-00936: missing expression"
-"ORA-00921: unexpected end of SQL command"
 "ORA-00933: SQL command not properly ended"
 "Unclosed quotation mark before the character string"
 "Incorrect syntax near"
@@ -1270,7 +1256,6 @@ inurl:search.php vbulletin
 inurl:footer.inc.php
 inurl:info.inc.php
 inurl:admin intitle:login
-intitle:admin intitle:login
 filetype:asp "Custom Error Message" Category Source
 inurl:admin filetype:xls
 inurl:admin inurl:userlist
@@ -1293,7 +1278,6 @@ intitle:"Nessus Scan Report" "This file was generated by Nessus"
 "Network Vulnerability Assessment Report"
 "Host Vulnerability Summary Report"
 intitle:index.of inbox
-intitle:index.of inbox dbx
 intitle:index.of inbox dbx
 "#mysql dump" filetype:sql
 allinurl:install/install.php
@@ -1352,7 +1336,6 @@ filetype:inc intext:mysql_connect
 inurl:/Citrix/Nfuse17/
 filetype:wab wab
 filetype:reg reg HKEY_CURRENT_USER username
-filetype:reg reg HKEY_CURRENT_USER SSHHOSTKEYS
 inurl:/tmp
 filetype:mbx mbx intext:Subject
 intitle:"eMule *" intitle:"- Web Control Panel" intext:"Web Control Panel" "Enter your password here."
@@ -1456,7 +1439,6 @@ inurl:lilo.conf filetype:conf password -tatercounter2000 -bootpwd -man
 filetype:php inurl:"logging.php" "Discuz" error
 intitle:"Microsoft Site Server Analysis"
 intitle:"Index of" passwords modified
-index.of.password
 "powered by webcamXP" "Pro|Broadcast"
 "powered by sphider" -exploit -ihackstuff -www.cs.ioc.ee
 "by Reimar Hoven. All Rights Reserved. Disclaimer" | inurl:"log/logdb.dta"
@@ -1712,8 +1694,6 @@ intitle:welcome.to.horde
 intitle:"php icalendar administration" -site:sourceforge.net
 intitle:"Web Server Statistics for ****"
 filetype:php inurl:index inurl:phpicalendar -site:sourceforge.net
-intitle:"php icalendar administration" -site:sourceforge.net
-intitle:phpMyAdmin "Welcome to phpMyAdmin ***" "running on * as root@*"
 inurl:irc filetype:cgi cgi:irc
 natterchat inurl:home.asp -site:natterchat.co.uk
 filetype:inf inurl:capolicy.inf
@@ -1873,7 +1853,6 @@ inurl:"8003/Display?what="
 intitle:"EverFocus.EDSR.applet"
 inurl:netscape.ini
 inurl:netscape.hst
-inurl:netscape.hst
 "powered | performed by Beyond Security's Automated Scanning" -kazaa -example
 "SquirrelMail version 1.4.4" inurl:src ext:php
 inurl:na_admin
@@ -1887,7 +1866,6 @@ filetype:inc mysql_connect OR mysql_pconnect
 "Powered by MercuryBoard [v1"
 intitle:"Index of" sc_serv.conf sc_serv content
 intitle:"welcome to mono xsp"
-intitle:"DEFAULT_CONFIG - HP"
 intitle:"supervisioncam protocol"
 +"HSTSNR" -"netop.com"
 inurl:getmsg.html intitle:hotmail
@@ -1903,7 +1881,6 @@ Powered.by.RaidenHTTPD intitle:index.of
 filetype:ini Desktop.iniintext:mydocs.dll
 "#mysql dump" filetype:sql 21232f297a57a5a743894a0e4a801fc3
 allinurl:wps/portal/ login
-intitle:asterisk.management.portal web-access
 ext:txt inurl:unattend.txt
 filetype:inf sysprep
 "Powered by UebiMiau" -site:sourceforge.net
@@ -2018,7 +1995,6 @@ rdbqds -site:.edu -site:.mil -site:.gov
 "Mail-it Now!" intitle:"Contact form" | inurl:contact.php
 "maxwebportal" inurl:"default" "snitz forums" +"homepage" -intitle:maxwebportal
 "Powered by AzDg" (2.1.3 | 2.1.2 | 2.1.1)
-intitle:"Content Management System" "user name"|"password"|"admin" "Microsoft IE 5.5" -mambo -johnny.ihackstuff
 "Powered by: Land Down Under 800" | "Powered by: Land Down Under 801" - www.neocrome.net
 "Powered by Monster Top List" MTL numrange:200-
 "login prompt" inurl:GM.cgi
@@ -2105,11 +2081,8 @@ http://www.google.com/search?q=intitle:%22Webview+Logon+Page%22&filter=0
 (intitle:"PRTG Traffic Grapher" inurl:"allsensors")|(intitle:"PRTG Traffic Grapher - Monitoring Results")
 intitle:"WxGoos-" ("Camera image"|"60 seconds" )
 "index of" intext:fckeditor inurl:fckeditor
-("powered by nocc" intitle:"NOCC Webmail") -site:sourceforge.net -Zoekinalles.nl -analysis
-intitle:"igenus webmail login"
 allintitle:"FirstClass Login"
 intext:"Powered By Geeklog" -geeklog.net
-intitle:admbook intitle:version filetype:php
 WEBalbum 2004-2006 duda -ihackstuff -exploit
 inurl:*.exe ext:exe inurl:/*cgi*/
 inurl:/counter/index.php intitle:"+PHPCounter 7.*"
@@ -2133,7 +2106,6 @@ intitle:"Device Status Summary Page" -demo
 (intitle:"WmSC e-Cart Administration")|(intitle:"WebMyStyle e-Cart Administration")
 intitle:"eXist Database Administration" -demo
 intitle:"Apache Tomcat" "Error Report"
-intext:"This site is using phpGraphy" | intitle:"my phpgraphy site"
 intext:"Powered by PCPIN.com" -site:pcpin.com -ihackstuff -"works with" -findlaw
 intitle:r57shell +uname -bbpress
 intitle:"iGuard Fingerprint Security System"
@@ -2160,7 +2132,6 @@ intitle:"AdventNet ManageEngine ServiceDesk Plus" intext:"Remember Me"
 intitle:"Your Network Device" Status (LAN | WAN)
 intitle:"Net2Phone Init Page"
 intitle:Top "Vantage Service Gateway" -inurl:zyxel
-intitle:"EvoCam" inurl:"webcam.html"
 ||Powered by [ClipBucket 2.0.91]
 inurl:-cfg intext:"enable password"
 allinurl:com_pccookbook
@@ -2213,9 +2184,7 @@ out.php?linkid=1
 " ActiveKB v1.5 Copyright Â©"
 allinurl:"com_garyscookbook"
 inurl:"index.php?conteudo="
-inurl:"section.php?name=singers"
 inurl:cat1.php?catID= "Spaceacre"
-"Powered by FubarForum v1.6"
 intext:Â©2003-2008 RC v3.1 Developed by: GA Soft
 details.php?p_id=
 allinurl:"modules/photo/viewcat.php?id"
@@ -2271,7 +2240,6 @@ inurl:index.php?option=com_noticia
 inurl:guestbook.php "Advanced GuestBook" "powered by phpbb"
 inurl:index.php?option=com_portfolio
 allinurl:"/ubbthreads/"
-"powered by zomplog"
 inurl:"/cgi-bin/ourspace/"
 inurl:index.php?option=com_joomradio
 "Powered by xeCMS"
@@ -2298,7 +2266,6 @@ inurl:index.php?option=com_yanc
 allinurl: "index.php?p=gallerypic img_id"
 inurl:classified.php phpbazar
 intext:"Powered by Firebrand Technologies"
-"Designed and Developed by Debliteck Ltd"
 Supernews 2.6
 "powered by ezUserManager"
 Powered by: PreProjects
@@ -2324,7 +2291,6 @@ intitle:"zFeeder admin panel"
 Powered by WebStudio
 inurl:"select_file2.php"
 "powered by Gradman"
-"Designed and Developed by Debliteck Ltd"
 "Powered by mlffat"
 inurl:"/squirrelcart/" -squirrelcart.com
 Engine powered by easyLink V1.1.0.
@@ -2388,7 +2354,6 @@ inurl:"com_omphotogallery"
 inurl:"sinagb.php"
 inurl:csc_article_details.php
 inurl:index.php?page=img Powered By Mini File Host
-allinurl:com_pccookbook
 "Powered by LDU"
 intext:"powered by tincan ltd"
 "REALTOR 747 - Version 4.11"
@@ -2470,7 +2435,6 @@ inurl:"com_cartweberp"
 inurl:com_doqment
 intext:PHPhotoalbum v0.5
 "Powered by OnePound"
-"Powered By : Yamamah Version 1.00"
 "powered by SnoGrafx"
 allinurl:"xGb.php"
 "Powered by ForumApp"
@@ -2503,7 +2467,6 @@ inurl:"com_pollxt"
 Powered by PHP Links from DeltaScripts
 inurl:index.php?option=com_calendario
 Powered by PNphpBB2 / Powered por PNphpBB2
-"Powered by Nukedit"
 Powered by "vcart 3.3.2"
 Powered by SkaLinks
 "Généré par KDPics v1.18"
@@ -2554,7 +2517,6 @@ Powered by: Con-Imedia
 (c) SriptBux 2008 | Powered By ScriptBux version 2.50 beta 1
 "powered by twg"
 allinurl:/phpress/
-"Powered by sendcard - an advanced PHP e-card program" -site:sendcard.org
 intext: "Powered by Marinet"
 UPublisher
 intitle:"Answer Builder" Ask a question
@@ -2566,7 +2528,6 @@ inurl:tr.php?id=
 inurl:index.php?mod=jeuxflash
 allinurl :"modules/gallery"
 intext:"Design by MMA Creative"
-inurl:tr.php?id=
 ''com_noticias''
 "MobPartner Counter" "upload files"
 allinurl: "modules/glossaires"
@@ -2586,7 +2547,6 @@ Powered by Maian Weblog v4.0
 Powered by: Maian Recipe v1.2
 Powered by: Maian Search v1.1
 Powered by: Maian Links v3.1
-Powered by: Maian Uploader v4.0
 "Powered By Steamcast "0.9.75 beta
 Powered by Maian Guestbook v3.2
 inurl:acrotxt.php wbb
@@ -2601,8 +2561,6 @@ inurl:"com_jjgallery
 intext:"jPORTAL 2" inurl:"mailer.php"
 inurl:CuteSoft_Client/CuteEditor
 ActionnÃƒÂ©e par smartblog
-inurl:tr.php?id=
-inurl:tr.php?id=
 allintext:"Browse Blogs by Category"
 inurl:option=com_mydyngallery
 inurl:index.php?mod=sondages
@@ -2631,7 +2589,6 @@ inurl:com_idoblog
 allinurl: com_gallery "func"
 "pForum 1.29a" OR ""Powie's PSCRIPT Forum 1.26"
 allinurl: "/modules/myTopics/"
-inurl:"com_ckforms"
 allinurl:"index.php?site=" "W-Agora"
 inurl:"index.php?m_id="
 Powered by MVC-Web CMS inurl:/index.asp?newsid=
@@ -2678,7 +2635,6 @@ inurl:"/index.php?m=" "PHPRecipeBook 2.39"
 "powered by webClassifieds"
 "Powered by SoftbizScripts" "ALL JOBS"
 inurl:com_jabode
-inurl:"nabopoll/"
 "Powered by CMScout Â©2005 CMScout Group"
 inurl:test.php Powered by TalkBack
 "Powered by Ovidentia"
@@ -2699,7 +2655,6 @@ inurl:tr.php?id= Reminder Service
 inurl:inc_contactusmanager.asp
 inurl:com_neorecruit
 "index.php?option=com_mdigg"
-"Uploader by CeleronDude."
 'SEO by NuSEO.PHP'
 powered by zeeways
 intitle:"Shorty (Beta)"
@@ -2713,7 +2668,6 @@ powered by Pixaria. Gallery
 "Powered by FlashGameScript"
 index.php?option=com_ongallery
 "This website is powered by Trio"
-content_by_cat.asp?contentid ''catid''
 browse_videos.php?
 inurl:JBSPro
 inurl:inc_joblistingmanager.asp
@@ -2738,7 +2692,6 @@ inurl:w3.php?nodeId=
 VS-Gästebuch V. ©
 Uebimiau Webmail v3.2.0-1.8
 "ATutor 1.6.4"
-"Search | Invite | Mail | Blog | Forum"
 elkagroup - Image Gallery v1.0 - All right reserved
 intext:"Powered by CLscript.com"
 inurl:"index.php?option=com_oziogallery"
@@ -2778,11 +2731,9 @@ inurl:classifieds/view.php?category=
 "Signkorn Guestbook 1.3"
 inurl:"powered by eggblog"
 "pForum 1.30"
-Powered By AJ Auction
 faqview.asp?key
 "Powered by: MFH v1"
 inurl:"com_beamospetition"
-"Powered By 4smart"
 inurl :/PhotoCart/
 "Powered by GetMyOwnArcade"
 Powered By : PersianBB.com
@@ -2800,7 +2751,6 @@ inurl:"com_portfol"
 "Powered by ZeeMatri"
 inurl:tr.php?id= Banner
 Powered By: 4images 1.7.1
-intext:"Powered by Max.Blog"
 intitle:USP FOSS Distribution
 inurl:"vbplaza.php?do="
 allintext:"Powered by: TotalCalendar"
@@ -2812,12 +2762,10 @@ Powered by YaBBSM V2.5.0 Based on YABB SE
 "Powered by YDC"
 Powered by emuCMS
 intitle:"Rx08.ii36B.Rv"
-intext:"Design by BB Media.Org"
 calendar.asp?eventdetail
 Powered by Multi Website 1.5
 Powered by iScripts VisualCaster
 "Powered by DesClub.com - phpLinkat"
-Powered by: Zanfi Solutions
 inurl:"com_equipment"
 "Everyone should be on TV! Now you can upload 2 TV"
 " created by creato.biz "
@@ -2862,7 +2810,6 @@ inurl:com_redshop
 Doop CMS
 "powered by sazcart"
 inurl:com_community
-allinurl:"/questcms/"
 inurl:news.php?mode=voir
 " Powered by Pie Cart Pro "
 inurl:index.php?ini[langpack]=
@@ -2878,13 +2825,11 @@ Powered by Online Email Manager
 "Web Site Design by Red Cat Studios"
 inurl:"webboard/view.php?topic="
 /index.php?option=com_restaurante
-inurl:"com_portfol"
 intitle:"DUcalendar 1.0"
 inurl:/infusions/e_cart
 allinurl:flashblog.html "flashblog"
 com_easybook
 inurl:index.php?option=com_nicetalk
-Powered by CMScout (c)2005 CMScout Group
 powered by minimal Gallery 0.8
 powered by sX-Shop
 inurl:"com_ignitegallery"
@@ -2936,7 +2881,6 @@ intext:"Event List 0.8 Alpha by schlu.net "
 developed by ARWScripts.com
 "powered by CMS Made Simple version 1.1.2"
 inurl:"view.php?ItemID=" rating "rate this review"
-"Webdesign Cosmos Solutions"
 inurl:cal_cat.php?op=
 inurl:com_liveticker
 intext:"Powered by the 1-2-3 music store"
@@ -2947,7 +2891,6 @@ inurl:employer_profile.php?compid=
 inurl:com_awd_song
 "MangoBery 1.0 Alpha"
 inurl:view_group.php?id=
-allinurl: "index.php?p=gallerypic img_id"
 allinurl:com_jpad
 allinurl:"com_candle"
 "powered by FlatPress"
@@ -2955,8 +2898,6 @@ inurl:ugroups.php?UID=
 allinurl:option=com_livechat
 Powered by phpMyDesktop|arcade v1.0 (final)
 inurl:com_products "intCategoryId"
-inurl:index.php?mod=jeuxflash
-inurl:"track.php?id="
 "Ladder Scripts by"
 "powergap" or "s04.php" or s01.php or s02.php
 "PKs Movie Database"
@@ -2966,7 +2907,6 @@ intext:" Website Design and Hosting By Netricks, Inc."
 com_thyme
 "PHP WEBQUEST VERSION " or inurl:"/phpwebquest/"
 All right reserved 2002-2003 (MSN/Web Server Creator)
-"Powerd by www.e-webtech.com"
 powered by PhpMesFilms
 "Internet Photoshow - Slideshow"
 inurl:choosecard.php?catid=
@@ -3024,10 +2964,8 @@ inurl:option=com_education_classes
 allinurl:"lyrics_menu/lyrics_song.php?l_id="
 infusions/recept/recept.php?
 "Powered By diskos"
-Copyright 2006 Â© Flax Article Manager v1.1
 Powered by PHP Image Gallery
 Powered By Pligg | Legal: License and Source
-inurl:/_blogadata/
 inurl:"com_a6mambocredits"
 "index.php?id_menu=" CMScontrol
 inurl:"com_eventcal"
@@ -3036,7 +2974,6 @@ inurl:profile.php?mode=
 Powered By SalSa Creations
 inurl:modules.php?op= "pollID"
 "Powered by SazCart"
-intext:"Powered by Max.Blog"
 "Powered by CMSimple"
 inurl:"com_performs"
 inurl:"com_mambowiki"
@@ -3045,7 +2982,6 @@ album.asp?pic= .jpg cat=
 "Multi-Page Comment System"
 inurl:"com_wmtpic"
 inurl:index.php?mode=game_player
-album.asp?pic= .jpg cat=
 inurl:"option=com_simpleshop" & inurl:"viewprod"
 intext:"Powered by Community CMS"
 "Powered by Scallywag"
@@ -3062,7 +2998,6 @@ Powered by Mitra Informatika Solusindo
 2009 © Satellite-X
 "Powered by bSpeak 1.10"
 Powered by osCommerce
-inurl:choosecard.php?catid=
 inurl:"com_jphoto"
 allinurl: e107_plugins/easyshop/easyshop.php
 inurl:"com_koesubmit"
@@ -3075,7 +3010,6 @@ index2.php?option=com_joomlaboard
 inurl:"cameralife/index.php"
 inurl:option=com_huruhelpdesk
 inurl:inc_membersareamanager.asp
-"Tanyakan Pada Rumput Yang Bergoyang"
 inurl:/component/jesectionfinder/
 intitle:phpMyAdmin
 inurl:"com_phocagallery"
@@ -3092,7 +3026,6 @@ allinurl:buyer/index.php?ProductID=
 "powered by Sitellite"
 "Powered by Comdev News Publisher"
 Powered By: AJ Square Inc
-inurl:option=com_huruhelpdesk
 inurl:inc_securedocumentlibrary.asp
 Powered by Dolphin
 inurl:"php/showContent.php?linkid="
@@ -3103,7 +3036,6 @@ Vibro-School CMS by nicLOR.net
 Copyright 2010. Software Index
 inurl:"com_linkdirectory"
 inurl:com_manager
-"Developed by Infoware Solutions"
 allinurl:"verliadmin"
 "Powered by UNAK-CMS"
 inurl:"com_quickfaq"
@@ -3125,7 +3057,6 @@ inurl:e107_plugins
 "Scientific Image DataBase"
 Powered by phpMyRealty
 "Powered by myUPB"
-inurl:"com_simpledownload"
 Powered by Flinx
 allinurl:"com_restaurante"
 Powered by MyHobbySite 1.01
@@ -3145,7 +3076,6 @@ Platform Dokeos 1.8.4 Â© 2007
 Powered By eLitius 1.0
 inurl:"com_artlinks"
 inurl:com_djclassifieds
-inurl:ratelink.php?lnkid=
 Powered by: deonixscripts.com
 inurl:com_ybggal
 Powered By Power Editor
@@ -3155,12 +3085,10 @@ allinurl:"com_ahsshop"do=default
 inurl:com_ice "catid"
 Powered by ExoPHPDesk v1.2 Final.
 allinurl:spaw2/dialogs/
-Powered by eLitius Version 1.0
 site:scartserver.com
 "realizacja eCreo.eu"
 inurl:index.php?option=com_akobook
 inurl:"/CMS/page.php?p="
-Powered by CMScout (c)2005 CMScout Group
 intext:"© Tainos Webdesign"
 inurl:"com_virtuemart"
 "Powered by RW::Download v2.0.3 lite"
@@ -3169,15 +3097,12 @@ index.php?option=com_swmenupro
 Powered by eclime.com
 inurl:"article.download.php"
 inurl:"com_mojo"
-inurl:"article.download.php"
 "Powered by LightBlog" - Powered by LightBlog
 "Powered by photokorn"
 "Powered by MetInfo 3.0"
-pages.php?id= "Multi Vendor Mall"
 Powered by Zylone IT
 "intitle:t3al shmeh"
 Powered by MetInfo 3.0
-Powered by Info Fisier.
 "Powered by WebText"
 Webdevelopment Tinx-IT
 "PHPGlossar Version 0.8"
@@ -3192,7 +3117,6 @@ inurl:/com_chronocontact
 inurl:"com_kochsuite"
 inurl:option=articles artid
 inurl:"com_jembed"
-"powered by Gradman"
 inurl:com_bfsurvey_profree
 inurl:option=com_cinema
 inurl:com_jejob
@@ -3204,10 +3128,8 @@ intext:"Parlic Design" inurl:id
 inurl:com_jotloader
 inurl:/wp-content/plugins/fgallery/
 © 2010 Powered by Subrion CMS
-Powered by Guruscript.com
 "powered by jshop"
 "Powered by TS Special Edition"
-inurl:/jobsearchengine/
 inurl:"com_jgen"
 inurl:com_n-forms
 "powered by gelato cms"
@@ -3233,7 +3155,6 @@ intitle:"CCMS v3.1 Demo PW"
 Powered by Dayfox Designs This is a port of WordPress
 "Powered By EgyPlus"
 inurl:com_seminar
-allintext:"Powered By Buddy Zone"
 inurl:index.php?option=com_ice
 Powered by LiteCommerce
 "Web Group Communication Center"
@@ -3249,11 +3170,9 @@ inurl:com_ezstore
 inurl:"option=com_elite_experts"
 inurl:"com_tupinambis"
 "Powered by AMCMS3"
-"Web Site Design by Red Cat Studios"
 allinurl:"com_cinema"
 "Powered by Clipshare"
 "Powered by PHPizabi v0.848b C1 HFP1"
-inurl:com_jejob
 inurl:"com_jpodium"
 intext:"Powered by: Virtual War v1.5.0"
 inurl:index.php/option?com_flexicontent
@@ -3298,20 +3217,15 @@ Powered by TeamCal Pro
 intext:"pLink 2.07"
 "Powered by Scripteen Free Image Hosting Script V1.2"
 allinurl:casting_view.php?adnum=
-inurl:/jobsearchengine/
 VevoCart Control System
 inurl:"com_digifolio"
 "index.php?option=com_resman"
 allinurl:offers_buy.php?id=
-inurl:/jobsearchengine/
 "index.php?option=com_rwcards"
-inurl:/jobsearchengine/
 intext:"Powered by Atomic Photo Album 1.1.0pre4"
 inurl:"com_fastball"
 Lebi soft Ziyaretci Defteri_v7.5
-allinurl:offers_buy.php?id=
 [ Powered by: RadBids Gold v4 ]
-"/subcat.php?cate_id="
 "Desenvolvido por: Fio Mental"
 "Powered by ProjectCMS"
 Powered by DorsaCms
@@ -3363,7 +3277,6 @@ inurl:com_jp_jobs
 "Cms.tut.su, 2009 g."
 "Powered By Aqua Cms"
 inurl:"com_jbudgetsmagic"
-inurl:"com_soundset"
 Powered by MyPHP Forum v3.0
 "Powered by CMS.GE"
 "Site powered by GuppY"
@@ -3372,11 +3285,9 @@ Powered by PHP F1 (Max's Image Uploader)
 inurl:"?option=com_bsadv"
 "Powered by PHP Live! v3.3"
 insite: SmarterMail Enterprise 7.1
-"Powered by Online Grades"
 "Copyright KerviNet"
 allinurl:option=com_rsmonials
 "Powered by F3Site"
-"Powered by ProjectCMS"
 "Powered by PunBB"
 "Developed by rbk"
 Powered by Elvin Bug Tracking Server.
@@ -3395,7 +3306,6 @@ inurl:com_seyret
 Nwahy.com 2.1 , inurl:'add-site.html'
 inurl:index.php?option=com_jombib
 "nukeai beta3"
-"Powered by UPB"
 intitle:"owl intranet * owl" 0.82
 Copyright 2006-2009 Insane Visions
 "powered by JAMM"
@@ -3408,7 +3318,6 @@ intext:"Powered by Pc4Uploader v9.0"
 "powered by shutter v0.1.1"
 "Powered by PHP Director 0.2"
 intitle:phpinfo intext:"php version" +windows
-"S-CMS by matteoiamma"
 inurl:"modules/articles/index.php?cat_id="
 "by Pivot - 1.40.5" +'Dreadwind' -pivotlog.net
 "PHP Easy Downloader"
@@ -3419,10 +3328,7 @@ inurl:"modules/articles/index.php?cat_id="
 aspWebLinks 2.0
 inurl:/webquest/soporte_derecha_w.php?
 intext:"Powered by pppblog"
-inurl:"printable_pedigree.php"
 "Powered by Leap"
-"BioScripts"
-inurl:sysinfo.cgi ext:cgi
 "Powered by Burning Board" -exploit -johnny
 "Welcome to Exponent CMS" | "my new exponent site"
 "Powered by PMOS Help Desk"
@@ -3437,12 +3343,9 @@ FhImage, powered by Flash-here.com
 "Powered by: Arab Portal v2"
 "Powered by PHP iCalendar"
 POWERED BY ALITALK
-Copyright 2010. Software Index
 "Powered by MDForum"
 "Powered by mojoPortal"
 intitle:"login to cacti"
-"BioScripts"
-"Powered by PHP Advanced Transfer Manager v1.30"
 Small Business Manager
 "Powered by webSPELL"
 "Powered by IMGallery"
@@ -3453,7 +3356,6 @@ Portal By vbPortal Version 3.5.0
 : inurll ', -font => '{Verdana} 8 bold') ->pack ( -side => "top" , -anchor => 'e' ) ;
 "Copyright @2007 Iatek LLC"
 "& Spider Friendly by Crack"
-intitle:"login to cacti"
 Welcome to your PHPOpenChat-Installation!
 "powered by TSEP - The Search Engine Project"
 WEBalbum 2004-2006 duda
@@ -3463,26 +3365,20 @@ intext:"Powered by simplog"
 inurl:php-stats.js.php
 "Powered by MercuryBoard"
 "Powered by Drake CMS" inurl:index.php?option=guestbook
-"Driven by DokuWiki"
 "powered by php update"
 Realizzato utilizzando Web Portal
-"powered by ILIAS"
 "This site is powered by CMS Made Simple"
 "by eXtreme Crew"
 "2007 Rafal Kucharski"
 "This forum powered by Phorum."
 "is proudly powered by WordPress"
 "Powered by Burning Board Lite 1.0.2 * 2001-2004"
-FhImage, powered by Flash-here.com
 "powered by blur6ex"
-"Powered by Claroline" -demo
-"Powered by Burning Board Lite 1.0.2 * 2001-2004"
 "Personal .NET Portal"
 "SmodBIP" & "Aktualno.ci"
 "SmodCMS" & "S.ownik"
 "is a product of Lussumo"
 inurl:"index.php?name=PNphpBB2"
-"Powered by Online Grades"
 "Powered by ClanTiger"	
 inurl:/modules/lykos_reviews/
 "Powered By X7 Chat"
@@ -3492,24 +3388,17 @@ inurl:/modules/xfsection/
 inurl:"phpwcms/index.php?id="
 "Copyright Devellion Limited 2005. All rights reserved."
 inurl:/modules/debaser/
-"Powered by Quick.Cms"
 inurl:/modules/rmgallery/
 intext:"2000-2001 The phpHeaven Team"
 "Basado en Spirate"
 "Barbecued by sNews"
-inurl:"printable_pedigree.php"
 "powered by discuz!
 "This web site was made with PostNuke"
 "Powered by Shop-Script FREE"
 "LinPHA Version 1.3.x" or "The LinPHA developers"
 "powered by Quick.Cart"
-"Powered by PHP-Update" -site:www.php-update.co.uk
-intext:"2000-2001 The phpHeaven Team" -sourceforge
-"Powered by MercuryBoard"
-"Powered by Coppermine Photo Gallery"
 "Content managed by the Etomite Content Management System"
 "powered by PCPIN.com"
-"Powered by Leap"
 inurl:"option=com_tophotelmodule"
 "Runcms Copyright" "2002 - 2007" +"page created"
 "Powered by eXV2 Vers"
@@ -3517,9 +3406,6 @@ inurl:"option=com_tophotelmodule"
 "Powered by XMB"
 "Powered by BIGACE 2.5"
 allintitle: powered by DeluxeBB
-"Powered by Online Grades"
-"Powered by ClanTiger"
-"AlumniServer project"
 inurl:imageview5
 "This site is powered by e107"
 "powered by tikiwiki"
@@ -3565,15 +3451,12 @@ intext: Copyright+MantisBT Group
 "Powered by: IRIran.net"
 "Powered by KaiBB 1.0.1"
 inurl:"/gadmin/index.php"
-inurl:"com_eventcal"
 "Powered by phpMySport"
-allintext:"fs-admin.php"
 inurl:web/frontend_dev.php -trunk
 inurl:"/modules.php?name=" "Maximus CMS"
 inurl:"index.php?m=content+c=rss+catid=10"
 "inurl:cultbooking.php"
 intext:"Powered by DZOIC Handshakes Professional"
-inurl:"/plugins/ImageManager/manager.php"
 inurl:"ab_fct.php?fct="
 inurl:app/etc/local.xml
 "made visual by sightFACTORY"
@@ -4417,7 +4300,6 @@ hardware | software "migration" intitle:index.of ext:xls | xlsx | doc | docx | p
 inurl:lighttpd.conf lighttpd site:github.com
 -site:smarty.net ext:tpl intext:"
 swiftmailer intitle:"index of" "smtp.yml" | "smtp.xml"
-intitle:"index of" "config.yml" | "config.xml" intext:login | auth
 intitle:"index of" "config.yml" | "config.xml" intext:login | auth
 intitle:"index of" ".gitignore"
 intext:APIKey ext:js | xml | yml | txt | conf | py -github -stackoverflow intitle:"index of"

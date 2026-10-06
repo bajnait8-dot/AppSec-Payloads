@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "wordlists": [
+    {
+      "path": "Auxiliary Data and Tools/common-surnames.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/curl-protocols.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/html-tags.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/http-request-headers/http-request-headers-common-non-standard-examples.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/http-request-headers/http-request-headers-common-non-standard-fields.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/http-request-headers/http-request-headers-fields-large.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Auxiliary Data and Tools/street-names.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Command Injection/Unix.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Command Injection/commands.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Cross Site Scripting/quick.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Common-Credentials/100k-most-used-passwords-NCSC.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/ftp-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/mssql-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/oracle-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/ssh-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/telnet-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/telnet-phenoelit.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/tomcat-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/windows-betterdefaultpasslist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Dork/Git/wordlist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Dork/Google/wordlist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Dork/Shodan/Recon.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Infrastructure/TCP_ports.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Infrastructure/common-http-ports.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Infrastructure/common-router-ips.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Variables/secret-keywords.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/AdobeCQ-AEM.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Apache.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/CMS/Sharepoint.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/CMS/joomla-plugins.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/CMS/sharepoint.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/CMS/wordpress.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/CMS/wp-plugins.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Common-DB-Backups.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/CommonBackdoors-PHP.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Domino-Hunter/Domino-Files.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Jenkins-Hudson.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/LinuxFileList.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Logins.fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/Oracle EBS wordlist.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/SVNDigger/cat/Language/js.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/URLs/urls-SAP.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/actions-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/actions-uppercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/actions.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/api-endpoints.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/objects-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/objects-uppercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/api/objects.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/big.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/burp-parameter-names.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/common.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-1.0.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-2.3-big.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-2.3-medium.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-2.3-small.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-lowercase-2.3-big.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-lowercase-2.3-medium.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/directory-list-lowercase-2.3-small.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Discovery/Web-Content/frontpage.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/golang.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/graphql.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/nginx.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/quickhits.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-directories-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-directories.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-extensions-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-extensions.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-files-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-large-files.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-medium-directories-lowercase.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/raft-medium-directories.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/ror.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/web-all-content-types.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/web-extensions.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/weblogic.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Discovery/Web-Content/wp-files.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/LFI-WindowsFileCheck.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/Linux-files.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/List_Of_File_To_Include.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/List_Of_File_To_Include_NullByteAdded.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/Traversal.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Inclusion/dot-slash-PathTraversal_and_LFI_pairing.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "File Upload/extensions.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Databases/Postgres-Enumeration.fuzzdb.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Fuzzing/Encoding-Characters/numeric-fields-only.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Encoding-Characters/special-chars.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Injection-Payloads/FormatString-Jhaddix.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Injection-Payloads/SSI-Injection-Jhaddix.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/OS-Specific-Attacks/Windows-Attacks.fuzzdb.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Fuzzing/Passwords/000webhost.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/Ashley-Madison.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/Cracked-Hashes/milw0rm-dictionary.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/Honeypot-Captures/python-heralding-sep2019.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/Keyboard-Combinations.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/Lizard-Squad.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/SCRABBLE/Merriam-Webster-SCRABBLE-4thEdition.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/SCRABBLE/SCRABBLE-munged-large.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/bt4-password.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/clarkson-university-82.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/darkc0de.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/hotmail.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/richelieu-french-top20000.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/twitter-banned.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Fuzzing/Passwords/unkown-azul.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "LDAP Injection/fuzz.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Open Redirect/payload.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Remote Code Execution/curl.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Remote Code Execution/ping.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "SQL Injection/hybrid.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "SQL Injection/union-select.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Source Code Analysis/malicious.txt",
+      "comment_prefixes": [
+        "#"
+      ]
+    },
+    {
+      "path": "Source Code Analysis/repo-scan.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Subdomain Takeover/fingerprints.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Template Injection/Server Side Templete Injection/master.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "User-Agents/UserAgents-IE.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Usernames/CommonAdminBase64.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Usernames/Honeypot-Captures/multiplesources-users-fabian-fingerle.de.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Usernames/Names/names.txt",
+      "comment_prefixes": []
+    },
+    {
+      "path": "Usernames/cirt-default-usernames.txt",
+      "comment_prefixes": []
+    }
+  ],
+  "preserved_structured_files": [
+    {
+      "path": "API Security Testing/bola-idor.txt",
+      "reason": "Multi-line request/header examples."
+    },
+    {
+      "path": "Auxiliary Data and Tools/cities.txt",
+      "reason": "Row correspondence with city-state-country.txt."
+    },
+    {
+      "path": "Auxiliary Data and Tools/city-state-country.txt",
+      "reason": "Row correspondence with cities.txt."
+    },
+    {
+      "path": "Cross Site Request Forgery/modern.txt",
+      "reason": "Multi-line HTML/JavaScript examples."
+    },
+    {
+      "path": "Cross Site Scripting/XSS1.txt",
+      "reason": "Includes multi-line HTML examples; repeated markup can be required."
+    },
+    {
+      "path": "Cross Site Scripting/html_tag_6000+.txt",
+      "reason": "Includes multi-line HTML examples; repeated markup can be required."
+    },
+    {
+      "path": "Cross Site Scripting/master.txt",
+      "reason": "Includes multi-line HTML examples; repeated markup can be required."
+    },
+    {
+      "path": "Cross Site Scripting/payload.txt",
+      "reason": "Includes multi-line HTML examples; repeated markup can be required."
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/oracle-ebs-passwordlist.txt",
+      "reason": "Paired rows with oracle-ebs-userlist.txt."
+    },
+    {
+      "path": "Default & Common Credentials/Default-Credentials/oracle-ebs-userlist.txt",
+      "reason": "Paired rows with oracle-ebs-passwordlist.txt."
+    },
+    {
+      "path": "Discovery/Web-Content/Domino-Hunter/LICENCE",
+      "reason": "Upstream licence text."
+    },
+    {
+      "path": "Fuzzing/General-Fuzzing/big-list-of-naughty-strings.txt",
+      "reason": "Sectioned reference corpus with repeated examples and invisible characters."
+    },
+    {
+      "path": "Fuzzing/General-Fuzzing/blns.json",
+      "reason": "Structured JSON array; validate decoded string uniqueness and provenance instead of deduplicating physical lines."
+    },
+    {
+      "path": "Fuzzing/Passwords/honeynet-withcount.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Passwords/honeynet.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Passwords/honeynet2.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Passwords/phpbb-cleaned-up.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Passwords/phpbb-withcount.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Passwords/phpbb.txt",
+      "reason": "Related counted/uncounted corpus; preserve row correspondence and provenance."
+    },
+    {
+      "path": "Fuzzing/Protocol-Format-Fuzzing/XML-FUZZ.txt",
+      "reason": "Multi-line XML structures."
+    },
+    {
+      "path": "HTTP Request Smuggling/payload.txt",
+      "reason": "Multi-line HTTP request fixtures."
+    },
+    {
+      "path": "Host Header Injection/payload.txt",
+      "reason": "Header sequences where duplicates are part of the example."
+    },
+    {
+      "path": "Insecure Deserialization/python.txt",
+      "reason": "Multi-line serialized data and source examples."
+    },
+    {
+      "path": "LDAP Injection/Login.txt",
+      "reason": "Multi-line annotated examples."
+    },
+    {
+      "path": "LDAP Injection/dump_data.txt",
+      "reason": "Annotated examples with repeated ellipses."
+    },
+    {
+      "path": "Template Injection/Client Side Templete Injection/sandbox_escape_angularjs.txt",
+      "reason": "Version-labelled examples; the same line can apply to different versions."
+    },
+    {
+      "path": "Template Injection/Server Side Templete Injection/Twig/template_format.txt",
+      "reason": "Multi-line template source examples."
+    },
+    {
+      "path": "Web Cache Deception/cache-poisoning.txt",
+      "reason": "Multi-line HTTP request examples."
+    },
+    {
+      "path": "XML External Entities/attack.txt",
+      "reason": "Multi-line XML examples."
+    }
+  ]
+}

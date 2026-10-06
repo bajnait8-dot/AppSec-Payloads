@@ -2223,7 +2223,6 @@
 .phphp
 .phppar
 .phpvreor.php
-.php
 .pht
 .pl.html
 .planetcom.ca
@@ -2447,3 +2446,4 @@
 .zip.php
 .{3,2048}
 .​htm​l
+.server.js

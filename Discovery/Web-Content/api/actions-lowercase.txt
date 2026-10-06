@@ -107,3 +107,6 @@ upload
 upset
 validate
 verify
+com
+latest
+recursive

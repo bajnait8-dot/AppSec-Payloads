@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "files": [
+    ".github/pull_request_template.md",
+    "API Security Testing/README.md",
+    "CONTRIBUTING.md",
+    "Discovery/Web-Content/README.md",
+    "Discovery/Web-Content/api/README.md",
+    "Forensics/README.md",
+    "Fuzzing/General-Fuzzing/README.md",
+    "GraphQL Injection/README.md",
+    "README.md",
+    "docs/CATALOG.md",
+    "docs/CONTENT_UPDATE.md",
+    "docs/DEDUPLICATION.md",
+    "docs/FILE_REVIEW.md",
+    "docs/MAINTENANCE.md",
+    "docs/UPSTREAM_REVIEW.md",
+    "docs/WORDLIST_GUIDE.md",
+    "docs/templates/CATEGORY.md"
+  ]
+}

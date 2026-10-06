@@ -80,7 +80,6 @@ root:7ujMko0vizxv
 root:7ujMko0admin
 root:system
 root:ikwb
-root:dreambox
 root:user
 root:realtek
 root:00000000
@@ -102,9 +101,6 @@ root:linux
 admin:system
 user:public
 admin:private
-guest:guest
-admin:admin
-root:root
 qbf77101:hexakisoctahedron
 ftpuser:password
 USER:USER
@@ -148,3 +144,5 @@ suma123:panger123
 debug:debug124
 root:root126
 guest:
+root:AK2040jk
+root:Fireitup

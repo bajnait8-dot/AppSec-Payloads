@@ -293,7 +293,6 @@
 /addVideo
 /add_volume
 /addworker
-/admin
 /admin/
 /admin/*
 /admin/actions
@@ -466,10 +465,8 @@
 /__/anotherpage
 /{any}
 /api
-/api/
 /api/accounts/{login:0x[0-9a-f]{40}}
 /api/accounts/{login:0x[0-9a-fA-F]{40}}
-/api/action
 /api/actions/cutover
 /api/actions/pause
 /api/actions/stop
@@ -530,7 +527,6 @@
 /api/comments
 /api/comments/recent
 /api/comment/vote
-/api/config
 /api/config.json
 /api/configuration/current
 /api/connect
@@ -597,7 +593,6 @@
 /api/gpsdPosition
 /api/graph.png
 /api/groups.create
-/api/health
 /api/healthz
 /api/index
 /api/info
@@ -637,7 +632,6 @@
 /api/markdown
 /api/me
 /api/messages/{message_id}/read
-/api/metadata/put
 /api/metrics/
 /api/miners
 /api/modules
@@ -711,7 +705,6 @@
 /api/purchaseOrders
 /api/purchaseOrders/{poNumber:\\d+}
 /api/push
-/api/put
 /api/questions/
 /api/radar
 /api/radar/count
@@ -727,7 +720,6 @@
 /api/record/R01
 /api/record-txt
 /api/register
-/api/reload
 /api/repo_contents
 /api/repos
 /api/repo_summary
@@ -736,7 +728,6 @@
 /api/reset
 /api/review_details
 /api/review_diff
-/api/rule
 /api/rule/{id}/parents
 /api/rule/{id}/parents/{vhid}
 /api/rule/{id}/rulesOrdered
@@ -791,7 +782,6 @@
 /api/spec.json
 /api/stat
 /api/stats
-/api/status
 /api/status/node/{node}/configuration
 /api/status/nodes
 /api/status/readiness
@@ -1226,7 +1216,6 @@
 /apps/settings/new
 /aql
 /archive/{bin:[A-Za-z0-9_-]+}/{format:[a-z]+}
-/args
 /argsonfields
 /armor/bust/{username:
 /art
@@ -1243,8 +1232,6 @@
 /artists/{id}
 /assertion
 /assertion/{name}
-/assets
-/assets/
 /assign
 /assignment/dev01/assignments/0
 /assignment/dev01/hash/0
@@ -1271,7 +1258,6 @@
 /auth/getInfo
 /auth/getStatus
 /auth/grant
-/auth/login
 /auth/logout
 /auth/new
 /{author}
@@ -1453,7 +1439,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /blob
 /blobinfo
 /blob/{key:.+}
-/block
 /block/{block_no}
 /block/{db}/{hash}
 /block/get
@@ -1544,7 +1529,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /ca.crt
 /cageAHRS
 /calibrateAHRS
-/callback
 /call/receive
 /call/{session}
 /campaigns
@@ -1887,9 +1871,7 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /copy
 /copy/
 /corpus
-/count
 /count/{db}/{count:[0-9]+}
-/counter
 /counter/all
 /countries
 /country/{country}
@@ -1931,7 +1913,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /cron_triggers/0520ffd8-f7f1-4f2e-845b-55d953a1cf46
 /cron_triggers/1
 /cryptrr
-/css/
 /cube/{username:
 /currency/rates
 /custom
@@ -1957,7 +1938,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /dataset
 /data/{type}/{idx}
 /date
-/db
 /db_cts.php
 /db_pma.php
 /ddl/exec
@@ -2011,7 +1991,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /debug/liveness
 /debug/logspy
 /debug/memory
-/debug/metrics
 /debug/mutexprofilefraction
 /debug/net_maps
 /debug/net_state
@@ -2022,21 +2001,16 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /debug/ping
 /debug/post/{session}
 /debug/pprof
-/debug/pprof/
 /debug/pprof/{_:.*}
 /debug/pprof/{action}
 /debug/pprof/block
-/debug/pprof/cmdline
 /debug/pprof/goroutine
 /debug/pprof/goroutineui/
 /debug/pprof/head
 /debug/pprof/heap
 /debug/pprof/mutex
 /debug/pprof/{name}
-/debug/pprof/profile
-/debug/pprof/symbol
 /debug/pprof/threadcreate
-/debug/pprof/trace
 /debug/query_rules
 /debug/query_stats
 /debug/read/{session}
@@ -2049,7 +2023,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /debug/state
 /debug/stats
 /debug/status
-/debug/stopper
 /debug/store
 /debug/sub-optimal-plan
 /debug/tables/
@@ -2185,7 +2158,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /distribution/{delegatorAddr}/rewards/withdraw
 /distribution/{delegatorAddr}/withdraw-address
 /distribution/{name}/json
-/dl/
 /dnd.endDnd
 /dnd.endSnooze
 /dnd.info
@@ -2200,7 +2172,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /dns_zones/zoneID/dns_records/recordID
 /dns-zones/zone/records
 /doc/
-/docs
 /dog
 /dog/
 /dog/bowzer
@@ -2244,7 +2215,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /dump/hierarchy
 /dumprecords
 /ec2tokens
-/echo
 /ECHO
 /echo1/
 /echo100
@@ -2309,7 +2279,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /{environment}/{secretpath}/{script}
 /envs
 /erc20Tx
-/error
 /errors/{status}
 /estimatedPayout
 /etag/
@@ -2436,8 +2405,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /folders
 /folders/{id}
 /follow/{username}
-/foo
-/foo/
 /{foo:.*~$}
 /{foo:.*asp$}
 /{foo:.*aspx$}
@@ -2648,7 +2615,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /good
 /google
 /gophercon
-/goroutine
 /goroutines
 /gossip/accept
 /gossip/add
@@ -2731,7 +2697,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /headers/response
 /_/health
 /_health
-/health
 /health-check
 /healthcheck
 /healthcheck.txt
@@ -2743,19 +2708,16 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /health/ready
 /health/shallow
 /_healthz
-/healthz
 /healthz/
 /healthz/live
 /healthz/ready
 /healthz/status
-/heap
 /heartbeat
 /heath
 /heatMap
 /height
 /height/{db}/{height:[0-9]+}
 /heldhistory
-/hello
 /hello/
 /hello/here
 /hello/:name
@@ -2763,7 +2725,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /helloworld
 /hell.php
 /helm/{username:
-/help
 /help-e.php
 /helpers
 /helpers2
@@ -2928,8 +2889,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /inc
 /incentive/claim
 /incomplete/
-/index
-/index/
 /indexes
 /index.html
 /index/{index}
@@ -3280,7 +3239,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /LogDriver.StopLogging
 /log/{flip}
 /-/login
-/login
 /login/
 /logins
 /logins/{action}
@@ -3356,7 +3314,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /members/id/{id}
 /members/name/{name}
 /memdump
-/memory
 /mempool_fees.json
 /mempool_fees.txt
 /mempool_stats.json
@@ -3373,7 +3330,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /meta
 /metadata
 /meta.js
-/metrics
 /metrics/
 /metrics/details/
 /metrics/find
@@ -3545,7 +3501,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /noheader
 /no-location-redirect
 /nonce
-/nonswagger
 /noquery
 /notes
 /notes/{action}
@@ -3624,7 +3579,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /operators/{region_id}
 /option/add
 /option/add/request
-/options
 /orders
 /orders/
 /orders/46f73695-82bb-447a-bf96-6635f0fb0ce7
@@ -3904,7 +3858,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /pie
 /pin
 /_ping
-/ping
 /ping.view
 /pins.add
 /pins.list
@@ -4056,13 +4009,9 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /pprof
 /pprof/
 /pprof/*
-/pprof/block
 /pprof/cmdline
-/pprof/goroutine
-/pprof/heap
 /pprof/profile
 /pprof/symbol
-/pprof/threadcreate
 /pprof/trace
 /pr
 /prdata
@@ -4118,7 +4067,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /products/{brand}/{model}
 /products/{id:[0-9]+}
 /products/{key}
-/profile
 /profile/download
 /profile/:name
 /profile/:name/photos
@@ -4274,7 +4222,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /p/{sessionId}
 /pubkey
 /pubkeys
-/public
 /public/css/main.css
 /public/img/bali.jpg
 /public_ips
@@ -4395,7 +4342,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /recoverpassword
 /redeem
 /redeem-ticket
-/redirect
 /redirect/
 /redirect307/
 /redirected
@@ -4704,7 +4650,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /repos/u/r/git/trees/s
 /repos/u/r/languages
 /repo/want
-/req
 /reqinfo
 /request
 /request/{db}/{hash}
@@ -4860,7 +4805,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /route/
 /route/reload
 /router-healthz
-/routes
 /routes/{id}
 /route/stat
 /route/{variable}/index
@@ -4872,7 +4816,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /{rpath:.*\\.png$}
 /{rpath:.*\\.txt$}
 /{rpath:.*\\.woff[/]{0,1}.*$}
-/rpc
 /rpc/
 /rules
 /rules/{name}
@@ -4991,7 +4934,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /search/topics
 /search/users
 /second
-/secret
 /secrets
 /secrets/1b8068c4-3bb6-4be6-8f1e-da0d1ea0b67c
 /secrets/1b8068c4-3bb6-4be6-8f1e-da0d1ea0b67c/acl
@@ -5280,12 +5222,10 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /start
 /started
 /start_trace
-/stat
 /stat/app
 /state
 /statgetset
 /stat/go
-/static/
 /static/css/
 /static/img/
 /static/js/
@@ -5293,7 +5233,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /statistics
 /statistics/all
 /stat/livestat
-/stats
 /stats/assets/compliance
 /stats/count
 /stats/counter
@@ -5328,7 +5267,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /stats/top-unused-instance-resource
 /stats/types
 /-/status
-/status
 /status/
 /status/{code}
 /status/{code:[0-9]+}
@@ -5409,7 +5347,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /stream.view
 /style.css
 /stylesheets/{name}.css
-/sub
 /subChainCoinToFst
 /subChainTransaction
 /sub.example.org
@@ -5561,7 +5498,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /terraform-provider-badsig/
 /terraform-provider-template/
 /__/test
-/test
 /test/0
 /test/1
 /test1
@@ -5622,7 +5558,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /themes/:key
 /themes/:theme
 /thing
-/thread
 /threadcreate
 /throttle
 /throttle/
@@ -6548,10 +6483,8 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /version/config/publish
 /versions
 /vet
-/video
 /videoAgent
 /video_bbox_labeling
-/view
 /view/
 /view/complete/list
 /view/ephemeral
@@ -6683,7 +6616,6 @@ Binary file ./ovh__cds/.git/objects/pack/pack-a92dc88f1d9fcb8b27c7ce128a184ffeb8
 /wrong-redirect
 /_ws
 /_ws/
-/ws
 /ws/echo
 /ws/events
 /ws/logs/{name}

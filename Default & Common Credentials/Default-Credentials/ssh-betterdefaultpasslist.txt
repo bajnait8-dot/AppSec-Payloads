@@ -123,9 +123,13 @@ hacker:compass
 samurai:samurai
 ubuntu:ubuntu
 root:openvpnas
-misp:Password1234
 root:wazuh
 student:password123
 root:roottoor
 centos:reverse
 root:reverse
+root:password
+zyfwp:PrOw!aN_fXp
+manage:!manage
+monitor:!monitor
+padmin:padmin

@@ -3545,3 +3545,6 @@ httpclient.js
 remoteobject.js
 on_load_main.js
 jscript_textarea_counter.js
+vue.js
+manifest.js.map
+app.js.map

@@ -12,7 +12,6 @@
 /httpd/logs/error.log
 /httpd/logs/error_log
 /logs/access.log
-/logs/access.log
 /logs/error.log
 /logs/error_log
 /access_log

@@ -70,7 +70,6 @@
 /WebServiceServlet
 /_async
 /_async/*
-/_async/AsyncResponseService
 /_async/AsyncResponseServiceHttps
 /_async/AsyncResponseServiceJms
 /_async/AsyncResponseServiceSoap12

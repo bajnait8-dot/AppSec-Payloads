@@ -84,3 +84,6 @@
 /wp-login.php
 /wp-signup.php
 /wp-register.php
+/cms
+/cms/
+/processwire/
