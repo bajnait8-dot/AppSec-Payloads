@@ -13989,7 +13989,6 @@ Westford Avenue
 Westfield Way
 Westfield Place
 Westfield Leas Drive
-Westfield Court
 Westfield Commons
 Westfield Avenue
 Westfern Court
@@ -15549,7 +15548,6 @@ United Street
 Unionville-Feura Bush Road
 Union Way
 Union Village Road
-Union Street North
 Union Station Road
 Union School Way
 Union Park Street
@@ -16363,7 +16361,6 @@ Tindall Trail
 Tindall Road
 Tindall Lane
 Tinari Drive
-Tina Lane
 Tina Lane
 Tin Pan Alley
 Tin Cup Lane
@@ -17245,7 +17242,6 @@ Sydbury Lane
 Sycamore Woods Drive
 Sycamore Woods Court
 Sycamore Terrace
-Sycamore Street
 Sycamore Springs Lane
 Sycamore Shoals
 Sycamore Ridge Lane
@@ -22328,7 +22324,6 @@ Richfield Road
 Richfield Court
 Richconn Road
 Richboro Road
-Richboro Road
 Richardsons Brook Drive
 Richardson Street East
 Richardson Road
@@ -24163,7 +24158,6 @@ Pine View Court
 Pine View Avenue
 Pine Valley Terrace
 Pine Valley Place
-Pine Valley Lane
 Pine Valley Lane
 Pine Valley Cove
 Pine Tree Trail
@@ -28011,7 +28005,6 @@ Millwrighter Way
 Millwright Drive
 Millway Road
 Millville Road
-Millview Court
 Milltowne Road
 Milltown Terrace
 Millstream Road
@@ -28634,7 +28627,6 @@ Meadowcreek Road
 Meadowcreek Circle
 Meadowburn Lane
 Meadowbrook Terrace
-Meadowbrook Road
 Meadowbrook Place
 Meadowbrook Court
 Meadowbright Lane
@@ -28831,7 +28823,6 @@ McDuffie Street
 McDuffie Drive
 McDuff Avenue South
 McDowell Street
-McDowell Road West
 McDowell Road East
 McDowell Lane
 McDowell Drive
@@ -29169,7 +29160,6 @@ Marsham Drive
 Marshallville Road
 Marshallton-Thorndale Road
 Marshall Terrace
-Marshall Street West
 Marshall Street North
 Marshall Street NW
 Marshall Road
@@ -31668,7 +31658,6 @@ Lakeside Boulevard
 Lakeshore Pointe Drive
 Lakeshore Circle
 Lakes at Cheshire Drive
-Lakes at Cheshire Drive
 Lakes North Drive
 Lakeridge Lane
 Laker Court
@@ -33665,7 +33654,6 @@ Irish Moss Court
 Irish Mittens Court
 Irish Hill Road
 Iris Street North
-Iris Street
 Iris Street
 Iris Place NE
 Iris Place
@@ -47072,7 +47060,6 @@ Brightonwood Drive
 Brighton Street West
 Brighton Street East
 Brighton Street
-Brighton Road
 Brighton Place North
 Brighton Park Drive
 Brighton Knoll Parkway South
@@ -52099,7 +52086,6 @@ A Court
 50th Drive North
 50th Avenue North
 500th Place
-4th Street North
 4th Street Extension West
 4th East Street
 4th Baxter Street
@@ -52113,7 +52099,6 @@ A Court
 49th Drive North
 49th Avenue NE
 490 Road East
-48th Street West
 48th Street West
 48th Street SE
 48th Street North
@@ -52388,13 +52373,11 @@ A Court
 23rd Avenue
 239th Street West
 238th Street West
-238th Street West
 236th Street West
 235th Street West
 233rd Terrace NW
 233rd Drive NW
 232nd Street West
-22nd Street NE
 22nd Street NE
 22nd Place West
 22nd Place SE
