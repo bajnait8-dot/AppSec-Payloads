@@ -20471,3 +20471,11 @@ zzz
 ~webmaster
 ~www
 graphql
+.git
+README.md
+Readme.md
+__better_errors
+dismiss
+loginURL
+readme.md
+webpack.manifest.json
