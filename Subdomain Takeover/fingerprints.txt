@@ -21,7 +21,6 @@ helpjuice.com
 helpscoutdocs.com
 feedpress.me
 freshdesk.com
-ghost.io
 statuspage.io
 tumblr.com
 wordpress.com
