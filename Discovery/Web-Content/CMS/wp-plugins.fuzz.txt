@@ -13364,3 +13364,7 @@ wp-content/plugins/zorpia-thats-hot-box/
 wp-content/plugins/zpecards/
 wp-content/plugins/zune-card/
 wp-content/plugins/zune-stats/
+wp-content/plugins/broken-link-manager/
+wp-content/plugins/ga-google-analytics/
+wp-content/plugins/mail-masta/
+wp-content/plugins/site-editor/
