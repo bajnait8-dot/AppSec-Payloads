@@ -37,3 +37,7 @@
 .swf
 .txt
 .xml
+.hta
+.json
+.phar
+.rb
