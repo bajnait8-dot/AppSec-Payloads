@@ -323,3 +323,13 @@
 /web.sql.gz
 /dbadmin.rar
 /site.sql.tar
+/accounts.sql
+/back.sql
+/backups.sql
+/clients.sql
+/customers.sql
+/database.sql
+/database.sqlite
+/setup.sql
+/sqldump.sql
+/localhost.sql
