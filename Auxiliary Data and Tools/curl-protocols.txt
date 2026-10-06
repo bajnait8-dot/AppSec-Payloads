@@ -26,3 +26,7 @@ smtp
 smtps
 telnet
 tftp
+gophers
+mqtt
+ws
+wss
