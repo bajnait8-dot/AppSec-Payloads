@@ -9,7 +9,6 @@ select current_setting('port');
 select current_setting('password_encryption');
 select current_setting('krb_server_keyfile');
 select current_setting('virtual_host');
-select current_setting('port');
 select current_setting('config_file');
 select current_setting('hba_file');
 select current_setting('data_directory');
