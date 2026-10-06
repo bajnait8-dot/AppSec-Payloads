@@ -9,10 +9,8 @@
 3comcso:RIP000
 :
 :0
-:0
 :10023
 :1064
-:1234
 :1234
 :12345
 :1234admin
@@ -50,8 +48,6 @@
 :Telecom
 :_Cisco
 :access
-:access
-:admin
 :admin
 :adminttd
 :adtran
@@ -59,7 +55,6 @@
 :atc123
 :backdoor
 :cascade
-:cisco
 :cisco
 :citel
 :connect
@@ -77,7 +72,6 @@
 :nokai
 :nokia
 :password
-:password
 :pento
 :private
 :public
@@ -87,11 +81,9 @@
 :secure
 :sitecom
 :smcadmin
-:smcadmin
 :snmp-Trap
 :speedxess
 :star
-:sysadm
 :sysadm
 :system
 :x40rocks
@@ -225,7 +217,6 @@ acc:acc
 adfexc:adfexc
 adm:
 admin2:changeme
-admin:
 admin:
 admin:0
 admin:1111
@@ -454,7 +445,6 @@ readwrite:lucenttech1
 recovery:recovery
 replicator:replicator
 ro:ro
-root:
 root:
 root:0P3N
 root:1234
