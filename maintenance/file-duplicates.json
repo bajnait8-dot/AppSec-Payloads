@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "sha256": "065ef65136911a56bd5d167fb8e65b154593d59b923155f59aaa8dedcdf7a2c4",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/CmdServlet.java",
+        "Web-Shells/FuzzDB/servlet/CmdServlet.java",
+        "Web-Shells/JSP/hackk8/jsp2/CmdServlet.java",
+        "Web-Shells/JSP/hackk8/jsp_77/CmdServlet.java"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "088560ef4219e5ad23a13a31895baa512da8667453c4b0298ddfcd312104b1ff",
+      "paths": [
+        "Remote Code Execution/PHPInfo/phpinfo.\"\"gif",
+        "Remote Code Execution/PHPInfo/phpinfo.\"gif",
+        "Remote Code Execution/PHPInfo/phpinfo.''gif",
+        "Remote Code Execution/PHPInfo/phpinfo.'gif",
+        "Remote Code Execution/PHPInfo/phpinfo.php-1.gif",
+        "Remote Code Execution/PHPInfo/phpinfo.php.\"\"gif",
+        "Remote Code Execution/PHPInfo/phpinfo.php.\"gif",
+        "Remote Code Execution/PHPInfo/phpinfo.php.''gif",
+        "Remote Code Execution/PHPInfo/phpinfo.php.'gif"
+      ],
+      "reason": "Filename and extension variants are intentional upload/parser test cases; identical content does not make their names interchangeable."
+    },
+    {
+      "sha256": "196f3b55a293f0cc381b3a427fe743f7ea93faaf7b8d421beb420c52fc05e6df",
+      "paths": [
+        "Web-Shells/FuzzDB/list.php",
+        "Web-Shells/FuzzDB/php/list.php"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "319040bad23d4d4c36c6db35f2d44650aba8ef3e34652f3a39bb383cf6f988db",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/ListServlet.class",
+        "Web-Shells/JSP/hackk8/jsp2/ListServlet.class",
+        "Web-Shells/JSP/hackk8/jsp_77/ListServlet.class"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "331d081d6fa2241b5b695dffcdf830d9bcd52d97a472057168a4a487215f805b",
+      "paths": [
+        "Web-Shells/net-friend/asp/asp目录可写扫描/01.aspx",
+        "Web-Shells/net-friend/asp/asp目录可写扫描/1.aspx",
+        "Web-Shells/net-friend/asp/asp目录可写扫描/finaly.aspx",
+        "Web-Shells/net-friend/可读写目录探测/从注册表中读存在路径.aspx"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "3f37210290d0bb6419182d5dcf65b7517b0198d67fa4a8f9e19471e54699ff53",
+      "paths": [
+        "Web-Shells/FuzzDB/cmd.php",
+        "Web-Shells/FuzzDB/php/cmd.php"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "41ac1d141f5fbcb1ec57dc25fbda6f5d7a1e154d7e9f9e34369f64dc1a35aeb7",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/CmdServlet.class",
+        "Web-Shells/JSP/hackk8/jsp2/CmdServlet.class",
+        "Web-Shells/JSP/hackk8/jsp_77/CmdServlet.class"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "43b8f0e9af863a67afe7cd6c5de465931e2b16882ce744c8b4264b40d86c7fe0",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/ListServlet.java",
+        "Web-Shells/FuzzDB/servlet/ListServlet.java",
+        "Web-Shells/JSP/hackk8/jsp2/ListServlet.java",
+        "Web-Shells/JSP/hackk8/jsp_77/ListServlet.java"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "447286de6b80a554a59b971a84aed07594bb2bfb66e0760363a6b36b930c35ce",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/UpServlet.class",
+        "Web-Shells/JSP/hackk8/jsp2/UpServlet.class",
+        "Web-Shells/JSP/hackk8/jsp_77/UpServlet.class"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "580c4815db65a2b1ae851156dcb7607d274f5feadf3903a7a348aaea6190027c",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/list.jsp",
+        "Web-Shells/FuzzDB/list.jsp",
+        "Web-Shells/JSP/hackk8/jsp2/list.jsp",
+        "Web-Shells/JSP/hackk8/jsp_77/list.jsp"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "68bf5aa0bd998fb780b07dc4b6f19e3f27fc84812dbd64cabb880785c675782e",
+      "paths": [
+        "Auxiliary Data and Tools/zip-codes.txt",
+        "Fuzzing/1-2-3-4-5-6 Digit Pins/5digit.txt"
+      ],
+      "reason": "The same zero-padded five-digit data is indexed as auxiliary values and numeric PIN test data. Preserve both category paths; the filename alone does not establish that every number is an assigned postal code."
+    },
+    {
+      "sha256": "6d6e862775f353a85ae5ef1e9103adaaae19e0466aa6efd92100f7c821d31663",
+      "paths": [
+        "Web-Shells/FuzzDB/sh/up.sh",
+        "Web-Shells/FuzzDB/up.sh"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "70f6ddcbb39ff8fac130933bab7695b056cbf6c3730032c71f18a5a5f10d27e6",
+      "paths": [
+        "Web-Shells/FuzzDB/jsp/UpServlet.java",
+        "Web-Shells/FuzzDB/servlet/UpServlet.java",
+        "Web-Shells/JSP/hackk8/jsp2/UpServlet.java",
+        "Web-Shells/JSP/hackk8/jsp_77/UpServlet.java"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "74a40d1f616e3843e5b5c6e4c26b6d1afe387ae4cf7e9778f476ed483587a09a",
+      "paths": [
+        "Web-Shells/JSP/hackk8/fuck-jsp/no.jsp",
+        "Web-Shells/JSP/jfolder01.jsp",
+        "Web-Shells/JSP/no.jsp",
+        "Web-Shells/net-friend/jsp/no.jsp"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "9c187470da5b287bf03552bcc36ef74d3a636125aa7e8492f64c3ef89c046ee3",
+      "paths": [
+        "Remote Code Execution/PHPInfo/phpinfo.jpg.php",
+        "Remote Code Execution/PHPInfo/phpinfo.php",
+        "Remote Code Execution/PHPInfo/phpinfo.php3",
+        "Remote Code Execution/PHPInfo/phpinfo.php4",
+        "Remote Code Execution/PHPInfo/phpinfo.php5",
+        "Remote Code Execution/PHPInfo/phpinfo.php7",
+        "Remote Code Execution/PHPInfo/phpinfo.php;.txt",
+        "Remote Code Execution/PHPInfo/phpinfo.phpt",
+        "Remote Code Execution/PHPInfo/phpinfo.pht",
+        "Remote Code Execution/PHPInfo/phpinfo.phtml",
+        "Remote Code Execution/PHPInfo/phpinfo.txt"
+      ],
+      "reason": "Filename and extension variants are intentional upload/parser test cases; identical content does not make their names interchangeable."
+    },
+    {
+      "sha256": "ac97efa3594b96d8580e596d1b32e381e7e96755ac77f8c9c1214eac8bf6943e",
+      "paths": [
+        "Discovery/Web-Content/BurpSuite-ParamMiner/lowercase-headers",
+        "Web Cache Deception/param_miner.txt"
+      ],
+      "reason": "Header names are available in both web-content discovery and cache-testing contexts. Both raw-file paths are retained."
+    },
+    {
+      "sha256": "b553d4cebb6f9f2f752ebe00b6a23fa2dcf9cbc77b38041255e41b95ae2a85c3",
+      "paths": [
+        "Web-Shells/FuzzDB/cmd.sh",
+        "Web-Shells/FuzzDB/sh/cmd.sh"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "b737ffa3f9e55df488de58c004dcca678596c874624c2ced38b51c34f6846e14",
+      "paths": [
+        "Web-Shells/138shell/S/smtpd.py.txt",
+        "Web-Shells/py/smtpd.py"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "c953f215c5b45546fb790990e62d2c2c92fcc44c12e4bf7d49582f4621c6505c",
+      "paths": [
+        "Web-Shells/JSP/JFolder.jsp",
+        "Web-Shells/JSP/hackk8/fuck-jsp/JFolder.jsp",
+        "Web-Shells/net-friend/jsp/JFolder.jsp"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "cd59305ac8ce29116e3fe1c00bd826e03ea0a35649a1a5897b42c9fa79875ca9",
+      "paths": [
+        "Web-Shells/net-friend/aspx/aspxspy/read.txt",
+        "Web-Shells/net-friend/aspx/read.txt"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "d6e963c90df62b0d7ff26643ad772c956923c844887cd46fb08d4778385524e4",
+      "paths": [
+        "Web-Shells/JSP/hackk8/JSP/JSP无组件实现WEB上传.rar",
+        "Web-Shells/JSP/hackk8/JSP_66/JSP无组件实现WEB上传.rar"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "dad2fbae4c177135c75e0f08cfcfd7211591d4d081df4a1ab04202a770786cbb",
+      "paths": [
+        "Web-Shells/asp/RemExp.asp",
+        "Web-Shells/asp/Server Variables.asp",
+        "Web-Shells/asp/cpanel.asp",
+        "Web-Shells/asp/klasvayv.asp",
+        "Web-Shells/asp/xx.asp"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "eed383139dc3aa2879a473d9a569c30f54034824b164764bb04844c3d045e8af",
+      "paths": [
+        "Web-Shells/FuzzDB/list.sh",
+        "Web-Shells/FuzzDB/sh/list.sh"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "f3b7d05872da61d5a9d5db39462383a74a53d8e1115458cb7f553d590ed3233a",
+      "paths": [
+        "Web-Shells/FuzzDB/php/up.php",
+        "Web-Shells/FuzzDB/up.php"
+      ],
+      "reason": "Imported reference collections retain their package layouts and original paths. No collection-wide flattening or replacement with symlinks is performed; raw GitHub downloads and relative references would otherwise change."
+    },
+    {
+      "sha256": "f3d3efd76ba0c5a8fa7fd542bfef812bff784d58a9b0b3f279dcb54866f44056",
+      "paths": [
+        "Web-Shells/net-friend/aspx/aspxspy.aspx",
+        "Web-Shells/net-friend/aspx/aspxspy/1.aspx",
+        "Web-Shells/net-friend/aspx/aspxspy/aspxspy.aspx"
+      ],
+      "reason": "These files already had local modifications at the start of the cleanup. They were excluded from edits."
+    }
+  ]
+}
