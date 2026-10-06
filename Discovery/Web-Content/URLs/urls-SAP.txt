@@ -149,3 +149,4 @@
 /sap/public/myssocntl
 /sap/public/ping
 /sap/webcuif
+/developmentserver/metadatauploader
