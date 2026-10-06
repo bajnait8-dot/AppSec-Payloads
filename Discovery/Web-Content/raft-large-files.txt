@@ -21155,7 +21155,6 @@ Question.aspx
 QuestionAsk.jsp
 Questions.html
 QuickApply.asp
-RELEASE-NOTES.txt
 RESOURCE.FRK
 RFC822.php
 RPLOG.nsf
@@ -27265,11 +27264,9 @@ goto_top.php
 gotoad.html
 gotoforum.php
 gotoframe.php
-gotoitem.php
 gotojob.html
 gotolink.asp
 gotoprofile.htm
-gotoshop.php
 gotostore.php
 gotourl.aspx
 gottingen.html
@@ -28250,7 +28247,6 @@ install.lock
 install.log
 install.mysql.txt
 install.od
-INSTALL.md
 install.pgsql.txt
 install.shtml
 install_1-1.sql
@@ -37040,3 +37036,11 @@ zzzzz.php
 ~sample.html
 ~use.php
 ~~-jobs.html
+credentials.txt
+Contact.txt
+contacts.txt
+credential.txt
+credential.php
+credential.xml
+directory
+waybackverify.txt
