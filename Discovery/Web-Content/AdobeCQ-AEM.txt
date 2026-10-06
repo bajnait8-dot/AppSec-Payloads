@@ -39,13 +39,11 @@
 /damadmin#/content/dam
 /miscadmin#/etc/importers
 /etc/cloudservices.html
-/crx/packmgr/index.jsp
 /crx/packageshare
 /crx/de
 /system/console/profiler
 /system/console/diskbenchmark
 /libs/cq/workflow/content/console.html
-/libs/cq/workflow/content/inbox.html
 /etc/replication.html
 /etc/replication/treeactivation.html
 /etc/replication/agents.author.html
@@ -67,9 +65,6 @@
 /system/console/memoryusage
 /system/console/vmstat
 /system/console/productinfo
-/system/console/profiler
-/system/console/diskbenchmark
-/libs/granite/backup/content/admin.html
 /system/console/mimetypes
 /system/console/licenses
 /system/admin
