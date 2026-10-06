@@ -15,7 +15,6 @@ C:\xampp\FileZillaFTP\FileZilla Server.xml
 C:\xampp\MercuryMail\mercury.ini
 C:\mysql\bin\my.ini
 C:\xampp\php\php.ini
-C:\xampp\phpMyAdmin\config.inc.php
 C:\xampp\tomcat\conf\tomcat-users.xml
 C:\xampp\tomcat\conf\web.xml
 C:\xampp\sendmail\sendmail.ini
