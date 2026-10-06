@@ -12,7 +12,6 @@ maxadmin:maxadmin
 mxintadm:mxintadm
 maxreg:maxreg
 root:
-admin:admin
 admin:12345
 admin:1234
 admin:123456
