@@ -1,4 +1,4 @@
-# AppSec Payloads
+💞 AppSec Payloads
 
 A community collection of application-security test inputs, wordlists, reference examples, and supporting tools for penetration testers and bug bounty researchers.
 
